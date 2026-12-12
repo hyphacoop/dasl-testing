@@ -43,6 +43,7 @@ atcute=$(run atcute node main.js atcute)
 cd ../python
 cbrrr=$(run dag-cbrrr uv run main.py dag-cbrrr)
 pylibipld=$(run python-libipld uv run main.py libipld)
+pyiplddag=$(run py-ipld-dag uv run main.py py-ipld-dag)
 
 cd ../serde_ipld_dagcbor
 serde_ipld_dagcbor=$(run serde_ipld_dagcbor cargo run -q)
@@ -64,6 +65,7 @@ jq -n \
   --argjson atcute "$atcute" \
   --argjson cbrrr "$cbrrr" \
   --argjson pylibipld "$pylibipld" \
+  --argjson pyiplddag "$pyiplddag" \
   --argjson libipld "$libipld" \
   --argjson goipld "$goipld" \
   --argjson n0_dasl "$n0_dasl" \
@@ -77,6 +79,7 @@ jq -n \
     "atcute": $atcute,
     "dag-cbrrr": $cbrrr,
     "python-libipld": $pylibipld,
+    "py-ipld-dag": $pyiplddag,
     "n0_dasl": $n0_dasl,
     "serde_ipld_dagcbor": $serde_ipld_dagcbor,
     "libipld": $libipld,

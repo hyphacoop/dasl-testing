@@ -19,6 +19,11 @@ elif sys.argv[1] == "libipld":
 
     link = "https://github.com/MarshalX/python-libipld"
     version = pkg_version("libipld")
+elif sys.argv[1] == "py-ipld-dag":
+    from pyipld import roundtrip, invalid_decode, invalid_encode
+
+    link = "https://github.com/ipld/py-ipld-dag"
+    version = pkg_version("py-ipld-dag")
 else:
     raise Exception("unknown library name")
 

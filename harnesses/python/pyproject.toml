@@ -6,4 +6,5 @@ dependencies = [
     "cbor2>=6,<7",
     "cbrrr<2",
     "libipld<4",
+    "py-ipld-dag<1",
 ]
